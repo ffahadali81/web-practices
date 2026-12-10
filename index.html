@@ -1,20 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Day 1</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fahad Ali - Software Engineer</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <h1>Fahad Ali</h1>
-   <h2>WELCOME TO CAR LOVERS</h2>
-   <h3>USING MANY PEOPLE DAILY DRIVE</h3> <BR>
-    <P>This is my first class </P>
-    <strong> my first project car is mehran </strong> <br>
-    <em>i am a student from iqra university </em>
-    <a href="https://github.com/ffahadali81/web-practices"> Github Profile</a> <br>
-    <a href="https://www.instagram.com/club_f8b_pak/">club_f8b_pak</a> <br>
-    <img src="image.jpg" alt="Civic">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="container bar">
+      <a href="#home" class="logo">Fahad Ali</a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#about">About</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="mailto:alifahaad81@gmail.com" class="pill">Open to full-time</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="badge">Open to full-time · Select engagements</p>
+        <p class="role">Software Engineer</p>
+        <h1>Fahad ALI</h1>
+        <p class="intro">I build web, mobile and AI products from idea to production. Write one or two lines about what you do here.</p>
+        <div class="btns">
+          <a href="#work" class="btn primary">Explore selected work</a>
+          <a href="#contact" class="btn">Start a conversation</a>
+        </div>
+        <ul class="chips">
+          <li>Web Platforms</li><li>Mobile Apps</li><li>Applied AI</li><li>System Design</li>
+        </ul>
+      </div>
+      <div class="photo">
+        <small><img src="profile.jpeg" alt="Profile"></small>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section id="work">
+    <div class="container">
+      <p class="label">Selected work</p>
+      <h2>Projects I shipped end to end.</h2>
+      <p class="sub">Short case studies, from architecture to production.</p>
+
+      <div class="work-list">
+        <article class="work">
+          <span class="num">01</span>
+          <div>
+            <p class="meta">Realtime Platform</p>
+            <h3>Online Quiz System</h3>
+            <p>Quiz platform with student and admin panels, timed MCQ tests and automatic scoring.</p>
+            <p class="outcome"><b>Outcome:</b> Tests run live for many students at once.</p>
+            <ul class="tags"><li>React</li><li>Node.js</li><li>MySQL</li></ul>
+          </div>
+        </article>
+
+        <article class="work">
+          <span class="num">02</span>
+          <div>
+            <p class="meta">Business App </p>
+            <h3>Tailor Shop Manager</h3>
+            <p>Manages customers, measurements, orders and delivery dates for a tailoring shop.</p>
+            <p class="outcome"><b>Outcome:</b> Paper registers replaced with one dashboard.</p>
+            <ul class="tags"><li>JavaScript</li><li>Express</li><li>REST API</li></ul>
+          </div>
+        </article>
+
+        <article class="work">
+          <span class="num">03</span>
+          <div>
+            <p class="meta">Applied AI </p>
+            <h3>Portfolio</h3>
+            <p>HTML, CSS</p>
+            <p class="outcome"><b>Outcome:</b>-</p>
+            <ul class="tags"><li>-----</li><li>-----</li><li>-----</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="expertise" class="alt">
+    <div class="container">
+      <p class="label">Expertise</p>
+      <h2>Depth where it counts.</h2>
+      <div class="cols">
+        <div class="box">
+          <h3>Product systems</h3>
+          <p>Interface, API and data designed to work together.</p>
+          <ul><li>System design</li><li>API contracts</li><li>Performance</li></ul>
+        </div>
+        <div class="box">
+          <h3>Mobile platforms</h3>
+          <p>Cross-platform apps with login, sync and good performance.</p>
+          <ul><li>Flutter</li><li>Realtime sync</li><li>App releases</li></ul>
+        </div>
+        <div class="box">
+          <h3>Applied AI</h3>
+          <p>Search and LLM features built into real workflows.</p>
+          <ul><li>RAG pipelines</li><li>Vector search</li><li>Cost control</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <p class="label">About</p>
+      <h2>Built for real users, not for show.</h2>
+      <p class="about-text">Write a short paragraph about yourself: what you build, which tools you like, and what kind of work you want next.</p>
+      <div class="cols">
+        <div class="box"><h3>Systems over features</h3><p>Every screen connects to a clean data model.</p></div>
+        <div class="box"><h3>Clarity under load</h3><p>Clear code, tested key paths, honest trade-offs.</p></div>
+        <div class="box"><h3>Craft that compounds</h3><p>Each release should leave the code better.</p></div>
+      </div>
+    </div>
+
+    <div class="marquee">
+      <div class="track">
+        <span>TypeScript ✦ React ✦ Next.js ✦ Node.js ✦ Flutter ✦ PostgreSQL ✦ Firebase ✦ Playwright ✦ </span>
+        <span>TypeScript ✦ React ✦ Next.js ✦ Node.js ✦ Flutter ✦ PostgreSQL ✦ Firebase ✦ Playwright ✦ </span>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" class="alt">
+    <div class="container">
+      <p class="label">Stack</p>
+      <h2>Tools I use every day.</h2>
+      <div class="cols stack">
+        <div><h3>Languages</h3><ul><li>JavaScript</li><li>TypeScript</li><li>Python</li></ul></div>
+        <div><h3>Frontend</h3><ul><li>React</li><li>Next.js</li><li>Tailwind CSS</li></ul></div>
+        <div><h3>Backend</h3><ul><li>Node.js + Express</li><li>FastAPI</li><li>REST APIs</li></ul></div>
+        <div><h3>Data</h3><ul><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li></ul></div>
+        <div><h3>Mobile</h3><ul><li>Flutter</li><li>Firebase</li></ul></div>
+        <div><h3>Delivery</h3><ul><li>Git / GitHub</li><li>GitHub Actions</li><li>Playwright</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+<div class="contact-grid">
+
+  <div class="contact-item">
+    <span class="contact-label">EMAIL</span>
+    <a href="mailto:alifahaad81@gmail.com" class="contact-value">alifahaad81@gmail.com</a>
+  </div>
+
+  <div class="contact-item">
+    <span class="contact-label">LINKEDIN</span>
+    <a href="#" class="contact-value">fahad-ali-7395539392</a>
+  </div>
+
+  <div class="contact-item">
+    <span class="contact-label">GITHUB</span>
+    <a href="#" class="contact-value">ffahadali81</a>
+  </div>
+
+  <div class="contact-item">
+    <span class="contact-label">UPWORK</span>
+    <a href="#" class="contact-value">Freelancers</a>
+  </div>
+
+</div>
+
+
+  <footer>
+    <div class="container foot">
+      <span>Fahad Ali</span>
+      <span>&copy; 2026 · Fahad Ali</span>
+    </div>
+  </footer>
 
 </body>
 </html>
