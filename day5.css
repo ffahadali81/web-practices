@@ -1,0 +1,19 @@
+.container {
+    display: flex;
+    justify-content: space-around;
+
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color:gray;
+    justify-content: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: blueviolet;
+}
